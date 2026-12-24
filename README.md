@@ -1,24 +1,20 @@
+# 💰 Expense Tracker System
 
-# Expense Tracker System
+A desktop-based Expense Tracker application built using Python and PySide6 to manage daily income, expenses, budgets, and financial analytics.
 
-A desktop-based Expense Tracker application built using Python, PySide6 and SQLite.
+## 🚀 Features
 
-## Features
+- 📊 Dashboard with income, expenses and balance summary
+- 💸 Add, edit and delete transactions
+- 📁 Category-wise transaction management
+- 🎯 Monthly budget management
+- 📈 Financial analytics and charts
+- 📄 Export transaction reports to PDF
+- 📂 Export transaction data to CSV
+- 🗄️ SQLite database for data storage
+- 🎨 Modern and user-friendly interface
 
-- Dashboard with financial summary
-- Add, Edit and Delete Transactions
-- Income and Expense Management
-- Category Management
-- Monthly Budget Management
-- Budget Spending Overview
-- Financial Analytics
-- Monthly Income and Expense Charts
-- CSV Export
-- PDF Financial Reports
-- SQLite Database Storage
-- Professional User Interface
-
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - PySide6
@@ -26,45 +22,33 @@ A desktop-based Expense Tracker application built using Python, PySide6 and SQLi
 - Matplotlib
 - ReportLab
 
-## Installation
+## ⚙️ Installation
 
-Clone the repository:
+1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/palakprajapati221-source/expense-tracker-system.git
 ```
 
-Open the project folder:
+2. Open the project folder:
 
 ```bash
 cd expense-tracker-system
 ```
 
-Create a virtual environment:
-
-```bash
-python -m venv .venv
-```
-
-Activate virtual environment on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Install dependencies:
+3. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+4. Run the application:
 
 ```bash
 python main.py
 ```
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 expense-tracker-system/
@@ -73,27 +57,26 @@ expense-tracker-system/
 │   └── db.py
 │
 ├── ui/
-│   ├── main_window.py
-│   ├── dashboard.py
-│   ├── transactions.py
-│   ├── budgets.py
 │   ├── analytics.py
+│   ├── budgets.py
+│   ├── dashboard.py
+│   ├── main_window.py
+│   ├── pdf_report.py
 │   ├── styles.py
-│   └── pdf_report.py
+│   └── transactions.py
 │
 ├── main.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## Database
+## 👩‍💻 Developer
 
-The application uses SQLite for storing transactions, categories and budgets.
+**Palak Prajapati**
 
-## Author
+GitHub: [palakprajapati221-source](https://github.com/palakprajapati221-source)
 
-Your Name
+---
 
-## License
-
-This project is created for educational and portfolio purposes.
+⭐ If you find this project useful, consider giving it a star!
